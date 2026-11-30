@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [jakesgordon/javascript-snakes](https://github.com/jakesgordon/javascript-snakes). Original LICENSE and credits retained.
+
 Javascript Snakes
 =================
 
